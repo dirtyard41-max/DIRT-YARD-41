@@ -1103,13 +1103,10 @@ function showLightboxImage(index){
 }
 function openLightbox(index){
   showLightboxImage(index);
-  lightbox.classList.add('open');
-  lightbox.setAttribute('aria-hidden','false');
   document.body.style.overflow='hidden';
 }
 function closeLightbox(){
   lightbox.classList.remove('open');
-  lightbox.setAttribute('aria-hidden','true');
   document.body.style.overflow='';
 }
 
